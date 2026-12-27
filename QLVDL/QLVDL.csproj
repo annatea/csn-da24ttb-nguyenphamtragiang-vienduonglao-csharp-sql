@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D38F56FD-30D4-44B7-AC1D-AA8DB4231F75}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QLVDL</RootNamespace>
+    <AssemblyName>QLVDL</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="classforfrm\chedoannhom.cs" />
+    <Compile Include="classforfrm\chitietdiung.cs" />
+    <Compile Include="classforfrm\class_dotthuphi.cs" />
+    <Compile Include="classforfrm\khoanphi.cs" />
+    <Compile Include="classforfrm\khu.cs" />
+    <Compile Include="classforfrm\lienhenguoithan.cs" />
+    <Compile Include="classforfrm\luutru.cs" />
+    <Compile Include="classforfrm\monanuong.cs" />
+    <Compile Include="classforfrm\ncc.cs" />
+    <Compile Include="classforfrm\nguyenlieu.cs" />
+    <Compile Include="classforfrm\nhomnl.cs" />
+    <Compile Include="classforfrm\phong.cs" />
+    <Compile Include="classforfrm\thanhtoan.cs" />
+    <Compile Include="classforfrm\theodoichedo.cs" />
+    <Compile Include="dotthuphi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="dotthuphi.Designer.cs">
+      <DependentUpon>dotthuphi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_chedoannhom.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_chedoannhom.Designer.cs">
+      <DependentUpon>frm_chedoannhom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_chitietdiung.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_chitietdiung.Designer.cs">
+      <DependentUpon>frm_chitietdiung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_khoanphi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_khoanphi.Designer.cs">
+      <DependentUpon>frm_khoanphi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_khu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_khu.Designer.cs">
+      <DependentUpon>frm_khu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_lienhent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_lienhent.Designer.cs">
+      <DependentUpon>frm_lienhent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_luutru.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_luutru.Designer.cs">
+      <DependentUpon>frm_luutru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_monanuong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_monanuong.Designer.cs">
+      <DependentUpon>frm_monanuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ncc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_ncc.Designer.cs">
+      <DependentUpon>frm_ncc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_nct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_nct.Designer.cs">
+      <DependentUpon>frm_nct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_NguoiThan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_NguoiThan.Designer.cs">
+      <DependentUpon>frm_NguoiThan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_nguyenlieu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_nguyenlieu.Designer.cs">
+      <DependentUpon>frm_nguyenlieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_nhomNL.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_nhomNL.Designer.cs">
+      <DependentUpon>frm_nhomNL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_phong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_phong.Designer.cs">
+      <DependentUpon>frm_phong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_thanhtoan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_thanhtoan.Designer.cs">
+      <DependentUpon>frm_thanhtoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_theodoichedo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_theodoichedo.Designer.cs">
+      <DependentUpon>frm_theodoichedo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NguoiCaoTuoi.cs" />
+    <Compile Include="NguoiThan.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="thaotaccsdl.cs" />
+    <Compile Include="Vien_dashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Vien_dashboard.Designer.cs">
+      <DependentUpon>Vien_dashboard.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="dotthuphi.resx">
+      <DependentUpon>dotthuphi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_chedoannhom.resx">
+      <DependentUpon>frm_chedoannhom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_chitietdiung.resx">
+      <DependentUpon>frm_chitietdiung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_khoanphi.resx">
+      <DependentUpon>frm_khoanphi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_khu.resx">
+      <DependentUpon>frm_khu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_lienhent.resx">
+      <DependentUpon>frm_lienhent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_luutru.resx">
+      <DependentUpon>frm_luutru.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_monanuong.resx">
+      <DependentUpon>frm_monanuong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_ncc.resx">
+      <DependentUpon>frm_ncc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_nct.resx">
+      <DependentUpon>frm_nct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_NguoiThan.resx">
+      <DependentUpon>frm_NguoiThan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_nguyenlieu.resx">
+      <DependentUpon>frm_nguyenlieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_nhomNL.resx">
+      <DependentUpon>frm_nhomNL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_phong.resx">
+      <DependentUpon>frm_phong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_thanhtoan.resx">
+      <DependentUpon>frm_thanhtoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_theodoichedo.resx">
+      <DependentUpon>frm_theodoichedo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Vien_dashboard.resx">
+      <DependentUpon>Vien_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_agecare.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_sach.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_noel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nguyen_lieu_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_bed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\elder_resident.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\beds.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nguyenlieu.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
